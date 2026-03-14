@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Dudu</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1 class="title">Birthday Surprise 🎂</h1>
+
+<!-- COUNTDOWN -->
+
+<div class="countdown">
+
+<div class="timeBox">
+<span id="days">0</span>
+<p>Days</p>
+</div>
+
+<div class="timeBox">
+<span id="hours">0</span>
+<p>Hours</p>
+</div>
+
+<div class="timeBox">
+<span id="minutes">0</span>
+<p>Minutes</p>
+</div>
+
+<div class="timeBox">
+<span id="seconds">0</span>
+<p>Seconds</p>
+</div>
+
+</div>
+
+<!-- ENVELOPE -->
+
+<div id="envelopeSection">
+
+<div class="envelope" onclick="openLetter()">
+Open This Dudu 💌
+</div>
+
+</div>
+
+<!-- MESSAGE -->
+
+<div id="messageSection">
+
+<div class="letter">
+
+<p id="typing"></p>
+
+<button onclick="goBack()">Back</button>
+
+</div>
+
+</div>
+
+<footer>
+
+<b>✨ HAPPY BIRTHDAY DUDU ✨</b>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
